@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  /* Add background image */
+  background: url('images/background\ \(1\).jpeg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column; /* so logo is on top */
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Dark overlay for readability (optional) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: -1;
+}
+
+/* Position logo title at the top center */
+.logo-container {
+  position: absolute;
+  top: 20px;           /* distance from top of the page */
+  left: 50%;
+  transform: translateX(-50%);  /* centers it horizontally */
+  text-align: center;
+}
+
+
+.logo-title {
+  color: green;
+  margin-top: 10px;
+  font-size: 20px;
+  letter-spacing: 1px;
+    font-weight: bold;
+}
+
+/* Form box styling */
+.form-box, .welcome-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+}
+
+
+
+.form-box, .welcome-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 95%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#loginMessage, #signupMessage {
+  margin-top: 10px;
+  color: red;
+}
